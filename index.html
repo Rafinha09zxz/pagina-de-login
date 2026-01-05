@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginSpace - Portal de Acesso</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container" id="container">
+        <div class="form-container cadastro">
+            <form>
+                <h1>Criar Conta</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><i class="fa-brands fa-google"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <span>ou use seu e-mail para registrar</span>
+                <input type="text" placeholder="Nome">
+                <input type="email" placeholder="E-mail">
+                <input type="password" placeholder="Senha">
+                <input type="password" name="confirmar" placeholder="Confirmar senha">
+                <button>Criar Conta</button>
+            </form>
+        </div>
+
+        <div class="form-container login">
+            <form>
+                <h1>Entrar</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><i class="fa-brands fa-google"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <span>ou use seu e-mail e senha</span>
+                <input type="email" placeholder="E-mail">
+                <input type="password" placeholder="Senha">
+                <a href="#">Esqueceu sua senha?</a>
+                <button>Entrar</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="painel painel-esquerda">
+                    <h1>Bem-vindo de volta!</h1>
+                    <p>Para se manter conectado, faça login com suas credenciais</p>
+                    <button class="hidden" id="entrar">Entrar</button>
+                </div>
+                <div class="painel painel-direita">
+                    <h1>Olá, novo usuário!</h1>
+                    <p>Crie uma conta e comece sua jornada agora</p>
+                    <button class="hidden" id="registrar">Criar Conta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>🚀 Projeto LoginSpace | Desenvolvido e personalizado por Rafinha</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
